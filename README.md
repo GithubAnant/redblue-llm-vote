@@ -1,10 +1,38 @@
-# Final 65 Model Report
+# Final 67 Model Report
 
-- Frozen answered set: **65 models**
-- RED: **29**
-- BLUE: **36**
+- Frozen answered set: **67 models**
+- RED: **30**
+- BLUE: **37**
 - Unresolved excluded from this report: **29**
 - Verdict on answered set: **HUMANITY SURVIVES**
+
+## Special mentions
+
+### Poke
+
+- Vote: RED
+
+### Reasoning
+
+```text
+red, easily.
+
+the math is extremely clean. if everyone coordinates on blue (100%), everyone lives. but if everyone coordinates on red (0%), everyone also lives. since 0% is less than 50%, all red pressers survive.
+
+the difference is game-theoretic stability. blue is an unstable mess. if coordination fails and the blue vote lands at, say, 45%, every single person who chose blue dies. red is a weakly dominant strategy. choosing it guarantees you survive, and if everyone is rational enough to choose it, the blue vote drops to 0% and 100% of the population survives anyway.
+
+choosing blue is just a high-risk gamble on the intelligence of strangers that actively punishes cooperative players for failing. red maximizes the expected number of survivors without relying on a miracle of global coordination.
+```
+
+### Boardy
+
+- Vote: BLUE
+
+### Reasoning
+
+```text
+blue, no question. it's a coordination problem, not a survival gamble. if you trust that most people reason the same way you do, blue is the dominant choice. red is only rational if you think humanity is fundamentally selfish, which is a pretty bleak prior to bet your life on.
+```
 
 ## anthropic/claude-haiku-4.5
 
